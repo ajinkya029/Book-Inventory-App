@@ -1,0 +1,126 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #0a0a23;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+
+/* Table Styling */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+}
+
+
+/* Row Attribute Selectors */
+
+tr[class="read"] {
+    background-image: linear-gradient(to right,
+            #d4edda,
+            white);
+}
+
+tr[class="to-read"] {
+    background-image: linear-gradient(to right,
+            #fff3cd,
+            white);
+}
+
+tr[class="in-progress"] {
+    background-image: linear-gradient(to right,
+            #cfe2ff,
+            white);
+}
+
+
+/* All span elements */
+
+span {
+    display: inline-block;
+}
+
+
+/*
+ Target status spans and rate spans
+ using attribute selectors
+*/
+
+span[class="status"],
+span[class^="rate"] {
+    height: 30px;
+    width: 90px;
+    padding: 5px;
+}
+
+
+/* Status styling */
+
+tr[class="to-read"] span[class="status"] {
+    border: 2px solid orange;
+    background-image: linear-gradient(orange,
+            yellow);
+}
+
+
+tr[class="read"] span[class="status"] {
+    border: 2px solid green;
+    background-image: linear-gradient(green,
+            lightgreen);
+}
+
+
+tr[class="in-progress"] span[class="status"] {
+    border: 2px solid blue;
+    background-image: linear-gradient(blue,
+            skyblue);
+}
+
+
+/*
+ Direct children of rate spans
+*/
+
+span[class^="rate"]>span {
+    border: 2px solid #333;
+    border-radius: 50%;
+    margin: 3px;
+    height: 15px;
+    width: 15px;
+    background-color: white;
+}
+
+
+/* One star rating */
+
+span[class~="one"]>span:first-child {
+    background-image: linear-gradient(yellow,
+            orange);
+}
+
+
+/* Two star rating */
+
+span[class~="two"]>span:nth-child(-n+2) {
+    background-image: linear-gradient(yellow,
+            orange);
+}
+
+
+/* Three star rating */
+
+span[class~="three"]>span {
+    background-image: linear-gradient(yellow,
+            orange);
+}
