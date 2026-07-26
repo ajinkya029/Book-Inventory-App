@@ -75,7 +75,7 @@ Book-Inventory-App/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/book-inventory-app.git
+git clone https://github.com/ajinkya029/Book-Inventory-App.git
 ```
 
 ### Open the project
